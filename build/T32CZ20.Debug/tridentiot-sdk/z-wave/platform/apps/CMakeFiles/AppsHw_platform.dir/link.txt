@@ -1,0 +1,2 @@
+arm-none-eabi-gcc-ar qc libAppsHw_platform.a CMakeFiles/AppsHw_platform.dir/src/apps_hw.c.obj CMakeFiles/AppsHw_platform.dir/src/board_init.c.obj CMakeFiles/AppsHw_platform.dir/src/board_indicator.c.obj
+arm-none-eabi-gcc-ranlib libAppsHw_platform.a

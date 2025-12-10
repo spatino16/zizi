@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/AppName/ZAF_AppName_weak.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/AppName/ZAF_AppName_weak.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/ZW_TransportMulticast.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/ZW_TransportMulticast.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/Association/src/CC_Association.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/Association/src/CC_Association.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/Association/src/CC_AssociationGroupInfo.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/Association/src/CC_AssociationGroupInfo.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/Association/src/CC_MultiChanAssociation.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/Association/src/CC_MultiChanAssociation.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/Association/src/association_plus.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/Association/src/association_plus.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/FirmwareUpdate/src/CC_FirmwareUpdate.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/FirmwareUpdate/src/CC_FirmwareUpdate.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/FirmwareUpdate/src/ota_util.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/FirmwareUpdate/src/ota_util.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/MultiChan/src/multichannel.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/MultiChan/src/multichannel.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/ZWavePlusInfo/src/CC_ZWavePlusInfo.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/ZWavePlusInfo/src/CC_ZWavePlusInfo.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/ZWavePlusInfo/src/cc_zwave_plus_info_config_api.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/CommandClasses/ZWavePlusInfo/src/cc_zwave_plus_info_config_api.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ProtocolConfig/src/zaf_protocol_config.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ProtocolConfig/src/zaf_protocol_config.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/TransportLayer/src/zaf_transport_tx.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/TransportLayer/src/zaf_transport_tx.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/configuration/src/zaf_config_api.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/__/tridentiot-sdk/z-wave/z-wave-stack/ZAF/configuration/src/zaf_config_api.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/adapters/ThermostatMode_Adapter.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/adapters/ThermostatMode_Adapter.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/app.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/app.c.obj.d"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/my_cc/CC_ThermostatMode.c.obj"
+  "CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/my_cc/CC_ThermostatMode.c.obj.d"
+  "zizi_dkncz20_usb_t32cz20.elf"
+  "zizi_dkncz20_usb_t32cz20.elf.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/zizi_dkncz20_usb_t32cz20.elf.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

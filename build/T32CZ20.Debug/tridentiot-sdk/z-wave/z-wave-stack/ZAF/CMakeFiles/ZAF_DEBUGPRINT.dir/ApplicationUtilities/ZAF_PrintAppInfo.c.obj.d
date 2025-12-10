@@ -1,0 +1,20 @@
+tridentiot-sdk/z-wave/z-wave-stack/ZAF/CMakeFiles/ZAF_DEBUGPRINT.dir/ApplicationUtilities/ZAF_PrintAppInfo.c.obj: \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/ZAF_PrintAppInfo.c \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/Components/DebugPrint/DebugPrint.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/config/zw_build_no.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_basis_api.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_typedefs.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_transport_api.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_security_api.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_radio.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_status.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_classcmd.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_init.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_status.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_misc.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/ZAF_PrintAppInfo.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/AppName/ZAF_AppName.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/AppName/config/zaf_appname_config.h

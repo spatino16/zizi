@@ -1,0 +1,14 @@
+{
+    "TR_MFG_TOKEN_SIGNED_BOOTLOADER_KEY_X": {
+        "value": "0xBF 0E 64 F2 79 C8 30 56 5F 53 A2 C0 44 12 49 20 8B C8 2A 6D 4B 97 17 CC 50 ED 52 CB 00 70 1D 64",
+        "value_type": "hex"
+    },
+    "TR_MFG_TOKEN_SIGNED_BOOTLOADER_KEY_Y": {
+        "value": "0x36 DF 8F CC 04 20 8E A4 7E F9 1D DC 50 1D A8 DB 4B C5 E2 96 B1 04 21 34 7C 1E 91 E8 C7 9D 65 B0",
+        "value_type": "hex"
+    },
+    "TR_MFG_TOKEN_BOOTLOAD_AES_KEY": {
+        "value": "0xBE E2 6C B4 10 33 E5 9A DB DC 2B 56 06 CC 18 61",
+        "value_type": "hex"
+    }
+}

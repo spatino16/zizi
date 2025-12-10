@@ -1,0 +1,33 @@
+Section Usage Details:
+
+[FLASH]
+  Section: .text                                      Addr: 0x10008000  Size: 257528 bytes
+  Section: .fw_properties                             Addr: 0x10046DF8  Size: 16     bytes
+  Section: zw_cc_handlers_v3                          Addr: 0x10046E08  Size: 540    bytes
+  Section: zw_zaf_event_distributor_cc_event_handler  Addr: 0x10047024  Size: 16     bytes
+  Section: zw_zaf_cc_config                           Addr: 0x10047034  Size: 16     bytes
+  Section: zw_protocol_cmd_handlers                   Addr: 0x10047044  Size: 112    bytes
+  Section: zw_protocol_cmd_handlers_lr                Addr: 0x100470B4  Size: 48     bytes
+  Section: .ARM.exidx                                 Addr: 0x100470E4  Size: 8      bytes
+  Section: .copy.table                                Addr: 0x100470EC  Size: 24     bytes
+  Section: .zero.table                                Addr: 0x10047104  Size: 16     bytes
+  Section: .nvm_storage                               Addr: 0x10085000  Size: 81920  bytes
+
+[RAM]
+  Section: .btl_mailbox                               Addr: 0x30000000  Size: 84     bytes
+  Section: .data                                      Addr: 0x30000054  Size: 3760   bytes
+  Section: .bss                                       Addr: 0x30000F08  Size: 53920  bytes
+  Section: .heap                                      Addr: 0x3002D400  Size: 8192   bytes
+  Section: .stack                                     Addr: 0x3002F400  Size: 2040   bytes
+  Section: .stack_seal_res                            Addr: 0x3002FBF8  Size: 8      bytes
+  Section: .ret_sram                                  Addr: 0x3002FC00  Size: 796    bytes
+  Section: .ret_counter                               Addr: 0x3002FF1C  Size: 4      bytes
+
+Summary:
+
+
+FLASH usage: 340244 / 593920 bytes
+FLASH remaining: 253676 bytes
+
+RAM usage: 68804 / 196608 bytes
+RAM remaining: 127804 bytes

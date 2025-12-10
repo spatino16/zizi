@@ -1,0 +1,19 @@
+tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/CMakeFiles/ZAF_retention_register.dir/ZAF_retention_register.c.obj: \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/ZAF_retention_register.c \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_retention_register.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_status.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/AppTimer.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/Components/SwTimer/SwTimer.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_basis_api.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_typedefs.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_transport_api.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_security_api.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_radio.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZWave/API/ZW_classcmd.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_init.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/PAL/inc/zpal_status.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/Components/SwTimer/SwTimerLiaison.h \
+ /trident-container-root-directory/tridentiot-sdk/z-wave/z-wave-stack/ZAF/ApplicationUtilities/ZAF_retention_register.h
